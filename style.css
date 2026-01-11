@@ -1,0 +1,434 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left image */
+.left {
+    width: 50%;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Right form */
+.right {
+    width: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.login-box {
+    width: 400px;
+}
+
+.logo {
+    color: #0b5ed7;
+    margin-bottom: 20px;
+}
+
+.login-box h3 {
+    font-size: 18px;
+    margin-bottom: 30px;
+    color: #333;
+}
+
+form input {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+}
+
+form input:focus {
+    border-color: #0b5ed7;
+}
+
+.forgot {
+    display: block;
+    margin-bottom: 15px;
+    font-size: 13px;
+    color: #555;
+    text-decoration: none;
+}
+
+.visitor {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #555;
+    cursor: pointer;
+    margin-bottom: 15px;
+}
+
+.or {
+    text-align: center;
+    margin: 15px 0;
+    color: #000000;
+}
+
+/* Social buttons */
+.facebook {
+    width: 70%;
+    padding: 12px;
+    background: #1877f2;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    margin-bottom: 10px;
+    cursor: pointer;
+    margin-left: 50%;      /* Push button to the right */
+    transform: translateX(-50%); /* Center relative to its new position */
+}
+
+.google {
+    width: 70%;
+    padding: 12px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    cursor: pointer;
+    margin-left: 50%;      /* Push button to the right */
+    transform: translateX(-50%); /* Center relative to its new position */
+}
+
+/* Login button */
+.login {
+    width: 40%;
+    padding: 14px;
+    background: #003049;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    
+    margin-left: 50%;      /* Push button to the right */
+    transform: translateX(-50%); /* Center relative to its new position */
+}
+
+.logo-container {
+    display: flex;           /* Align image and text in a row */
+    align-items: center;     /* Vertically center the text with the image */
+    gap: 10px;               /* Space between image and text */
+}
+
+.logo-img {
+    width: 60px;             /* Set your desired width */
+    height: 60px;            /* Set your desired height */
+    object-fit: contain;     /* Keep aspect ratio */
+}
+
+.logo-text {
+    font-size: 32px;         /* Adjust text size */
+    font-weight: bold;
+    color: #333;             /* Change text color if needed */
+}
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: flex-end;  /* Push to the far right */
+    padding-right: 150px;        /* Optional spacing from edge */
+}
+.single-line h3 {
+    font-size: 20px;
+    font-weight: bold;
+    white-space: nowrap;
+    overflow: visible;
+    text-overflow: clip;
+    width: 80%;
+    display: block;
+    color: #003049;
+
+    margin-left: 0;       /* Align closer to left */
+}
+.email, .password {
+    background-color: #003049;   /* Change background to white */
+    color: #ffffff;               /* Dark text for visibility */
+    border: 1px solid #ddd;    /* Light gray border */
+    border-radius: 8px;        /* Rounded corners */
+    padding: 14px;             /* Same padding as other inputs */
+    outline: none;             /* Remove default outline */
+    font-size: 15px;           /* Text size */
+}
+
+/* Optional: change border color on focus */
+.email:focus, .password:focus {
+    border-color: #0b5ed7;     /* Blue border when input is focused */
+}
+.visitor {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: transparent;
+    color: #353535;
+    cursor: pointer;
+    margin-bottom: 15px;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Only underline the words inside span */
+.visitor .underline {
+    border-bottom: 2px solid rgb(211, 211, 211);  /* Black line under "visitor mode" */
+    padding-bottom: 2px;              /* Optional spacing */
+}
+
+.facebook i,
+.google i {
+    margin-right: 10px;   /* Space between icon and text */
+    font-size: 18px;      /* Icon size */
+    vertical-align: middle;
+}
+.or {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #000000;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.or::before,
+.or::after {
+    content: "";
+    flex: 1;                 /* Fill space on left and right */
+    height: 1px;             /* Line thickness */
+    background: #ccc;        /* Line color */
+    margin: 0 10px;          /* Space between line and OR text */
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+}
+
+/* Container */
+.container {
+    display: flex;
+    height: 100vh;
+}
+
+/* Left image */
+.left {
+    width: 50%;
+}
+
+.left img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Right form */
+.right {
+    width: 50%;
+    background: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Login box */
+.login-box {
+    width: 500px;
+}
+
+/* Logo */
+.logo-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    justify-content: center;
+}
+
+.logo-img {
+    width: 60px;
+    height: 60px;
+    object-fit: contain;
+}
+
+.logo-text {
+    font-size: 32px;
+    font-weight: bold;
+    color: #003049;
+}
+
+/* Header */
+.single-line h3 {
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+    color: #003049;
+}
+
+/* Form rows */
+.form-row {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.form-row input {
+    flex: 1;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    color: #333;
+}
+
+.form-row input:focus {
+    border-color: #0b5ed7;
+}
+
+/* Full width inputs */
+.login-box input[type="password"] {
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    color: #333;
+}
+
+.login-box input[type="password"]:focus {
+    border-color: #0b5ed7;
+}
+
+/* Terms */
+.terms {
+    font-size: 13px;
+    margin-bottom: 20px;
+}
+
+.terms input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* Buttons */
+.form-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.cancel {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #ccc;
+    color: #333;
+    cursor: pointer;
+}
+
+.login {
+    flex: 1;
+    padding: 12px;
+    border: none;
+    border-radius: 30px;
+    background: #003049;
+    color: white;
+    cursor: pointer;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+    }
+    .left, .right {
+        width: 100%;
+        height: 50vh;
+    }
+    .form-row {
+        flex-direction: column;
+    }
+}
+.terms {
+    display: flex;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    font-size: 14px;
+    color: #00317b;
+    gap: 6px;
+}
+
+.terms input[type="checkbox"] {
+    width: 18px;
+    height: 18px;
+    cursor: pointer;
+}
+
+.terms label {
+    cursor: pointer;
+}
+
+.terms-link {
+    color: #1a73e8;
+    text-decoration: none;
+}
+
+.terms-link:hover {
+    text-decoration: underline;
+}
+
+
+
+.form-control {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    outline: none;
+    font-size: 15px;
+    background-color: white;
+    color: #333;
+}
+
+.form-control:focus {
+    border-color: #0b5ed7;
+}
+
+.password {
+    background-color: #003049!important;
+    color: #ffffff !important;
+}
+.email {
+    background-color: #003049 !important;
+    color: #ffffff !important;
+}
