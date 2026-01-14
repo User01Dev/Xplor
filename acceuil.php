@@ -1204,9 +1204,81 @@ text-decoration: none;
   filter: brightness(0) invert(1);
   cursor: pointer;
 }
+.main-nav {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
 
+/* Dropdown container */
+.dropdown {
+  position: relative;
+}
 
+/* Main link */
+.dropdown-toggle {
+  text-decoration: none;
+  color: #0f2c3f;
+  font-weight: 500;
+  cursor: pointer;
+}
 
+/* Hidden menu */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  background: white;
+  min-width: 180px;
+  padding: 10px 0;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  border-radius: 6px;
+  display: none;
+  z-index: 1000;
+}
+
+/* Dropdown links */
+.dropdown-menu a {
+  display: block;
+  padding: 10px 18px;
+  color: #0f2c3f;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.dropdown-menu a:hover {
+  background: #f0f6ff;
+}
+
+/* Show on hover */
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* espace entre l’image et le texte */
+}
+
+.logo img {
+  height: 32px; /* ajuste si besoin */
+  width: auto;
+}
+
+.logo span {
+  font-size: 18px;
+  font-weight: 600;
+  color: #0f2c3f;
+}
+.aa{
+  text-decoration: none;
+  color: #023646;
+}
+
+.sss{
+  color: white;
+  text-decoration: none;
+}
   </style>
 </head>
 
@@ -1214,17 +1286,32 @@ text-decoration: none;
 
   <!-- HEADER -->
   <header id="header">
-    <div class="logo">XplorTN</div>
+     <div class="logo">
+    <img src="logo.png" alt="XplorTN">
+    <span><a href="acceuil.php" class="aa">Xplor</a></span>
+  </div>
 
-    <nav>
-      <a href="#">Sites et Monuments ▼</a>
-      <a href="#">Galerie ▼</a>
-      <a href="#">défis et jeux ▼</a>
-      <a href="#">Contact ▼</a>
-    </nav>
+    <nav class="main-nav">
+  <div class="nav-item dropdown">
+    <a href="#" class="dropdown-toggle">
+      Sites et Monuments ▼
+    </a>
+
+    <div class="dropdown-menu">
+      <a href="dougga.php">Dougga</a>
+      <a href="kairouan.php">Kairouan</a>
+      <a href="matmata.php">Matmata</a>
+    </div>
+  </div>
+
+  <a href="galerie.php">Galerie</a>
+  <a href="#">Défis et jeux ▼</a>
+  <a href="contact.php">Contact</a>
+</nav>
+
 
     <div class="header-right">
-      <button class="signup-btn">sign up</button>
+      <button class="signup-btn"><a href="inscription.php" class="sss">sign up</a></button>
       <div class="lang">FR ▼</div>
     </div>
   </header>

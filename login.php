@@ -53,7 +53,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['email']) && isset($_PO
                 $_SESSION['loggedin'] = true;
                 
                 // Redirect to acceuil.php
-                header('Location: acceuil.php');
+                header('Location: acceuillogin.php');
                 exit();
             } else {
                 $login_error = "Invalid email or password";
