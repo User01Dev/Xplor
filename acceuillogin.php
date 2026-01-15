@@ -1905,13 +1905,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Logout confirmation
     const logoutBtn = document.querySelector('a[href*="logout"]');
-    if (logoutBtn) {
-        logoutBtn.addEventListener('click', function(e) {
-            if (!confirm('Are you sure you want to logout?')) {
-                e.preventDefault();
-            }
-        });
-    }
+    
 });
 </script>
 

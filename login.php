@@ -3,7 +3,10 @@
 session_start();
 
 // Redirect if already logged in
-
+if (isset($_SESSION['loggedin']) && $_SESSION['loggedin'] === true) {
+    header('Location: acceuillogin.php');
+    exit();
+}
 
 // Database configuration
 $host = 'localhost';
@@ -32,7 +35,22 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['email']) && isset($_PO
     if (empty($email) || empty($password_input)) {
         $login_error = "Please enter both email and password";
     } else {
-        // Prepare SQL statement to prevent SQL injection
+        // Check for admin login first
+        if ($email === 'admin@xplor.com' && $password_input === '123456789') {
+            // Admin credentials are correct
+            $_SESSION['user_id'] = 'admin';
+            $_SESSION['first_name'] = 'Admin';
+            $_SESSION['last_name'] = 'User';
+            $_SESSION['email'] = 'admin@xplor.com';
+            $_SESSION['loggedin'] = true;
+            $_SESSION['is_admin'] = true;
+            
+            // Redirect to crud.php for admin
+            header('Location: crud.php');
+            exit();
+        }
+        
+        // Prepare SQL statement to prevent SQL injection for regular users
         $stmt = $conn->prepare("SELECT id, firs_name, last_name, email, password FROM user WHERE email = ?");
         $stmt->bind_param("s", $email);
         $stmt->execute();
@@ -51,8 +69,9 @@ if ($_SERVER["REQUEST_METHOD"] == "POST" && isset($_POST['email']) && isset($_PO
                 $_SESSION['last_name'] = $last_name;
                 $_SESSION['email'] = $db_email;
                 $_SESSION['loggedin'] = true;
+                $_SESSION['is_admin'] = false;
                 
-                // Redirect to acceuil.php
+                // Redirect to acceuil.php for regular users
                 header('Location: acceuillogin.php');
                 exit();
             } else {
