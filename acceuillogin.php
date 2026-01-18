@@ -1526,7 +1526,14 @@ if (isset($_GET['logout'])) {
   text-decoration: none;
   color: #023646;
 }
-
+.mama {
+  text-decoration: none;
+  color: white;
+}
+.mmmmm{
+  text-decoration: none;
+  color: #1c4e6b;
+}
   </style>
 </head>
 
@@ -1567,7 +1574,7 @@ if (!isset($_SESSION['welcome_shown'])) {
   </div>
 
   <a href="galerielogin.php">Galerie</a>
-  <a href="#">Défis et jeux ▼</a>
+  <a href="quiz.php">Défis et jeux ▼</a>
   <a href="contactlogin.php">Contact</a>
 </nav>
 
@@ -1713,7 +1720,7 @@ if (!isset($_SESSION['welcome_shown'])) {
       patrimoine tunisien ?
     </h2>
 
-    <button class="quiz-btn">Clique ici</button>
+    <button class="quiz-btn"><a href="quiz.php" class="mama">Clique ici</a></button>
   </div>
 </section>
 
@@ -1785,7 +1792,7 @@ if (!isset($_SESSION['welcome_shown'])) {
     </div>
   </div>
 
-  <button class="avis-btn">partager votre expérience</button>
+  <button class="avis-btn"><a href="contactlogin.php" class="mmmmm">partager votre expérience</a></button>
 
   <div class="quiz-content">
     <div class="quiz-datee">

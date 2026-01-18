@@ -1279,6 +1279,10 @@ text-decoration: none;
   color: white;
   text-decoration: none;
 }
+.mama {
+  text-decoration: none;
+  color: white;
+}
   </style>
 </head>
 
@@ -1436,7 +1440,7 @@ text-decoration: none;
       patrimoine tunisien ?
     </h2>
 
-    <button class="quiz-btn">Clique ici</button>
+    <button class="quiz-btn"><a href="" class="mama">Clique ici</a></button>
   </div>
 </section>
 

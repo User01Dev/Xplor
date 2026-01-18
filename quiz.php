@@ -2699,6 +2699,56 @@ text-decoration: none;
       background: #e0e0e0;
       margin: 8px 0;
     }
+    .games-section {
+  position: relative;
+  width: 100%;
+  height: 530px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  height: 100%;
+}
+
+.box {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 600;
+  font-family: Arial, sans-serif;
+}
+
+.blue {
+  background-color: #1da1d8;
+  color: white;
+}
+
+.white {
+  background-color: white;
+  color: #0a3d62;
+}
+
+/* Center Image */
+.center-image {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 160px;      /* adjust size */
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+.zaza {
+    text-decoration: none;
+    color: white;
+}
+.zazaza {
+    text-decoration: none;
+    color: #023646;
+}
+
   </style>
 </head>
 
@@ -2760,7 +2810,54 @@ if (!isset($_SESSION['welcome_shown'])) {
       <div class="lang">FR ▼</div>
     </div>
   </header>
+<section class="games-section">
+  <div class="grid">
+    <div class="box blue"><a href="quizz.php" class="zaza">Quizz</a></div>
+    <div class="box white"><a href="place.php" class="zazaza">Chacun sa place</a></div>
+    <div class="box white"><a href="motsmeles.php" class="zazaza">Mots Mêlés</a></div>
+    <div class="box blue"><a href="patrimots.php" class="zaza">PatriMots</a></div>
+  </div>
 
+  <!-- Center Image -->
+  <img src="zaza.png" alt="center image" class="center-image">
+</section>
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Logo -->
+    <div class="footer-logo">
+      <img src="logo2.png" alt="XplorTn">
+      <span>XplorTn</span>
+    </div>
+
+    <!-- Links -->
+    <div class="footer-links">
+      <a href="#">Plan du site</a>
+      <a href="#">Mentions légales</a>
+      <a href="#">Cookies</a>
+    </div>
+
+    <!-- Contact -->
+    <div class="footer-contact">
+      <a href="#">Contact</a>
+      <a href="#">Aide</a>
+    </div>
+
+    <!-- Info -->
+    <div class="footer-info">
+      <p>+216 80 100 196</p>
+      <p>xplortn@gmail.com</p>
+    </div>
+
+    <!-- Social -->
+    <div class="footer-social">
+      <a href="#"><img src="facebook.png" alt="Facebook"></a>
+      <a href="#"><img src="insta.png" alt="Instagram"></a>
+      <a href="#"><img src="whats.png" alt="Whatsapp"></a>
+    </div>
+
+  </div>
+</footer>
  
 <script>
 document.addEventListener('DOMContentLoaded', function() {
